@@ -1,0 +1,8 @@
+# VS Code settings
+.vscode/
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
